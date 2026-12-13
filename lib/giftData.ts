@@ -25,7 +25,7 @@ const defaultGift: GiftData = {
   accentColor: "#38bdf8",                             // اللون الأزرق الفاتح المتوافق مع التصميم الجديد
   musicUrl: "",                                       // رابط الموسيقى هنا
   message: `Happy birthday to the man who truly embodies what it means to be my support and my safe place.
-Happy birthday to my first and last love 💙`,
+Happy birthday to my first and last love ❤️`,
 };
 
 const giftData: Record<string, GiftData> = {
